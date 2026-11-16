@@ -16,7 +16,10 @@ class Commodity extends Model
         'description',
         'unit',
         'price',
+        'price_updated_at',
+        'price_notes',
         'location',
+        'area',
         'image',
         'images',
         'quality_grade',
@@ -28,6 +31,7 @@ class Commodity extends Model
 
     protected $casts = [
         'price' => 'decimal:2',
+        'price_updated_at' => 'datetime',
         'images' => 'array',
         'is_available' => 'boolean',
         'is_featured' => 'boolean',

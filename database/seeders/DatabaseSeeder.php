@@ -13,18 +13,20 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // Seed kategori terlebih dahulu
+        // Seed kategori dan komoditas terlebih dahulu
         $this->call([
             CategorySeeder::class,
             CommoditySeeder::class,
             SiteSettingSeeder::class,
+            SupplierSeeder::class,
+            SupplyOfferSeeder::class,
         ]);
 
         // Buat user admin default
         User::factory()->create([
             'name' => 'Admin',
             'email' => 'admin@tanihubbroker.com',
-            'password' => bcrypt('password'), // Ganti password ini!
+            'password' => bcrypt('password'), // WAJIB DIGANTI di production!
         ]);
     }
 }
