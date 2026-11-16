@@ -33,6 +33,7 @@
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="{{ route('home') }}" class="text-gray-700 hover:text-green-600 font-medium">Beranda</a>
                     <a href="{{ route('commodities.index') }}" class="text-gray-700 hover:text-green-600 font-medium">Komoditas</a>
+                    <a href="{{ route('supply-offers.index') }}" class="text-gray-700 hover:text-green-600 font-medium">Peluang Pasokan</a>
                     <a href="{{ route('about') }}" class="text-gray-700 hover:text-green-600 font-medium">Tentang</a>
                     <a href="{{ route('contact') }}" class="text-gray-700 hover:text-green-600 font-medium">Kontak</a>
                     <a href="{{ route('quotes.create') }}" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
@@ -57,6 +58,7 @@
             <div class="px-2 pt-2 pb-3 space-y-1">
                 <a href="{{ route('home') }}" class="block px-3 py-2 text-gray-700 hover:bg-green-50 rounded">Beranda</a>
                 <a href="{{ route('commodities.index') }}" class="block px-3 py-2 text-gray-700 hover:bg-green-50 rounded">Komoditas</a>
+                <a href="{{ route('supply-offers.index') }}" class="block px-3 py-2 text-gray-700 hover:bg-green-50 rounded">Peluang Pasokan</a>
                 <a href="{{ route('about') }}" class="block px-3 py-2 text-gray-700 hover:bg-green-50 rounded">Tentang</a>
                 <a href="{{ route('contact') }}" class="block px-3 py-2 text-gray-700 hover:bg-green-50 rounded">Kontak</a>
                 <a href="{{ route('quotes.create') }}" class="block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700">Minta Penawaran</a>
@@ -104,6 +106,7 @@
                     <ul class="space-y-2">
                         <li><a href="{{ route('home') }}" class="text-gray-400 hover:text-white">Beranda</a></li>
                         <li><a href="{{ route('commodities.index') }}" class="text-gray-400 hover:text-white">Komoditas</a></li>
+                        <li><a href="{{ route('supply-offers.index') }}" class="text-gray-400 hover:text-white">Peluang Pasokan</a></li>
                         <li><a href="{{ route('about') }}" class="text-gray-400 hover:text-white">Tentang Kami</a></li>
                         <li><a href="{{ route('contact') }}" class="text-gray-400 hover:text-white">Kontak</a></li>
                     </ul>

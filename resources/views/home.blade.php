@@ -107,6 +107,10 @@
                class="bg-white text-green-600 px-8 py-3 rounded-lg font-semibold hover:bg-green-50 transition">
                 Minta Penawaran Sekarang
             </a>
+            <a href="{{ route('supply-offers.index') }}" 
+               class="bg-green-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-400 transition border-2 border-white">
+                Lihat Peluang Pasokan
+            </a>
             <a href="{{ route('contact') }}" 
                class="bg-green-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-400 transition border-2 border-white">
                 Hubungi Kami
