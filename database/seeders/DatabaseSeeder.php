@@ -22,11 +22,16 @@ class DatabaseSeeder extends Seeder
             SupplyOfferSeeder::class,
         ]);
 
-        // Buat user admin default
-        User::factory()->create([
-            'name' => 'Admin',
-            'email' => 'admin@tanihubbroker.com',
-            'password' => bcrypt('password'), // WAJIB DIGANTI di production!
-        ]);
+        // Buat user admin default HANYA untuk development/local
+        if (app()->environment('local')) {
+            User::factory()->create([
+                'name' => 'Admin Demo',
+                'email' => 'admin@demo.local',
+                'password' => bcrypt('password'), // Password demo - JANGAN untuk production!
+            ]);
+            
+            echo "\n⚠️  Admin demo dibuat: admin@demo.local / password\n";
+            echo "⚠️  WAJIB diganti untuk production! Gunakan: php artisan admin:create\n\n";
+        }
     }
 }

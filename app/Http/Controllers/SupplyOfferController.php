@@ -9,7 +9,8 @@ class SupplyOfferController extends Controller
 {
     public function index(Request $request)
     {
-        $query = SupplyOffer::with(['commodity', 'supplier'])
+        // TIDAK load supplier untuk keamanan - info supplier hanya untuk admin
+        $query = SupplyOffer::with(['commodity'])
             ->public()
             ->available()
             ->latest();
@@ -31,7 +32,8 @@ class SupplyOfferController extends Controller
 
     public function show($id)
     {
-        $offer = SupplyOffer::with(['commodity', 'supplier'])
+        // TIDAK load supplier untuk keamanan - info supplier hanya untuk admin
+        $offer = SupplyOffer::with(['commodity'])
             ->where('id', $id)
             ->public()
             ->firstOrFail();
